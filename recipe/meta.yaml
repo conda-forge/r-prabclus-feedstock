@@ -3,7 +3,7 @@
 
 package:
   name: r-prabclus
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ead9132babe7551a7c480c19e0ebead10a6320baeef3b0e10ed66e3cbbd64e8b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
